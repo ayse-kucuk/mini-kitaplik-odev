@@ -1,0 +1,146 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f7f9fc;
+  color: #333;
+  margin: 0;
+}
+
+.ana-kapsayici {
+  padding: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.baslik {
+  font-size: 2.8em;
+  color: #0d47a1;
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+.arama-filtre {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.filtre-dropdown {
+  padding: 8px 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+  height: 40px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.icerik-alani {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.kitaplar-alani {
+  flex: 2;
+  min-width: 350px;
+}
+
+.kitap-listesi {
+  list-style: none;
+  padding: 0;
+}
+
+.favoriler-kutusu {
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.favoriler-kutusu h2 {
+  font-size: 1.3em;
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.kitap-kutusu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  background-color: #ffffff;
+  transition: all 0.2s ease-in-out;
+}
+
+.kitap-kutusu:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.kitap-isim {
+  font-weight: 700;
+  font-size: 1.1em;
+  margin: 0 0 5px 0;
+}
+
+.kitap-yazar {
+  font-size: 0.9em;
+  color: #666;
+  margin: 0;
+}
+
+.favori-bos,
+.favori-dolu {
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.favori-bos {
+  background-color: #f0f0f0;
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+.favori-dolu {
+  background-color: #ffeb3b;
+  color: #333;
+  border: none;
+  box-shadow: 0 2px 4px rgba(255, 235, 59, 0.5);
+}
+
+.kaldir-buton {
+  background-color: #f7f7f7;
+  border: 1px solid #ddd;
+  color: #555;
+  padding: 5px 10px;
+  margin-left: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.favori-kitap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  font-size: 0.95em;
+  border-bottom: 1px dotted #eee;
+}
+
+.favori-kitap:last-child {
+  border-bottom: none;
+}
